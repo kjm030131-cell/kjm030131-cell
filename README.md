@@ -115,15 +115,6 @@ Three.js 브라우저 복셀 샌드박스. 타이틀, Safari 포인터 락 대�
 
 <img src="https://raw.githubusercontent.com/kjm030131-cell/kjm030131-cell/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contrib" />
 
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=kjm030131-cell&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophy" />
-</p>
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kjm030131-cell&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kjm030131-cell&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="langs" />
-</p>
-
 <img src="https://streak-stats.demolab.com?user=kjm030131-cell&theme=github-dark-blue&hide_border=true" alt="streak" />
 
 <picture>
