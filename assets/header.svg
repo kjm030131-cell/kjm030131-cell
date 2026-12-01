@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#0f2236" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fd0ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3fd0ff" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="boost" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a7cff"/>
+      <stop offset="1" stop-color="#3fd0ff"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="270" y="42" height="30" width="0"><animate attributeName="width" from="0" to="700" begin="0.2s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="270" y="74" height="60" width="0"><animate attributeName="width" from="0" to="700" begin="1.0s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="270" y="137" height="30" width="0"><animate attributeName="width" from="0" to="700" begin="1.8s" dur="1s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="270" y="167" height="30" width="0"><animate attributeName="width" from="0" to="700" begin="2.6s" dur="1s" fill="freeze"/></rect></clipPath>
+    <style>
+      .blink{animation:b 1s steps(1) infinite}
+      .blinks{animation:b 1.6s steps(1) infinite}
+      @keyframes b{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1000" height="240" fill="#05080f"/>
+  <rect width="1000" height="240" fill="url(#grid)"/>
+
+  <!-- frame brackets -->
+  <g stroke="#3fd0ff" stroke-width="2" fill="none">
+    <path d="M8 34V8H34"/><path d="M966 8H992V34"/><path d="M8 206V232H34"/><path d="M966 232H992V206"/>
+  </g>
+  <g fill="#3fd0ff" font-size="10" opacity=".6">
+    <text x="40" y="20">PROFILE</text>
+    <text x="960" y="20" text-anchor="end">2026</text>
+    
+    <text x="960" y="228" text-anchor="end">KJM030131-CELL</text>
+  </g>
+
+  <!-- reticle -->
+  <g transform="translate(140 120)">
+    <circle r="92" fill="none" stroke="#123049" stroke-width="1"/>
+    <circle r="70" fill="none" stroke="#3fd0ff" stroke-width="1.5" stroke-dasharray="4 6" opacity=".8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <g stroke="#3fd0ff" stroke-width="2">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6s" repeatCount="indefinite"/>
+      <path d="M0 -58V-44M0 58V44M-58 0H-44M58 0H44" />
+      <path d="M-40 -40l8 8M40 -40l-8 8M-40 40l8 -8M40 40l-8 -8" stroke-width="1.5" opacity=".7"/>
+    </g>
+    <g fill="none" stroke="#ff3b3b" stroke-width="2">
+      <rect x="-26" y="-26" width="52" height="52">
+        <animate attributeName="width" values="80;52;52" keyTimes="0;.25;1" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="80;52;52" keyTimes="0;.25;1" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="-40;-26;-26" keyTimes="0;.25;1" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-40;-26;-26" keyTimes="0;.25;1" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <circle r="3" fill="#ff3b3b"/>
+  </g>
+
+  <!-- pilot data -->
+  <g clip-path="url(#c1)"><text x="272" y="62" fill="#5f87ad" font-size="13" letter-spacing="2">// github.com/kjm030131-cell</text></g>
+  <g clip-path="url(#c2)"><text x="270" y="118" fill="#e8f4ff" font-size="50" font-weight="800" letter-spacing="8">KIM JAEMIN</text></g>
+  <g clip-path="url(#c3)"><text x="272" y="160" fill="#9cc6e6" font-size="15" letter-spacing="1">GAME DEVELOPER  ·  IoT, SOONCHUNHYANG UNIV.</text></g>
+  <g clip-path="url(#c4)"><text x="272" y="190" fill="#ffb020" font-size="15" letter-spacing="1">ARCLIGHT  —  1ST PLACE, 2026 SCHU GAME DEV CONTEST</text></g>
+
+  <!-- scanline -->
+  <rect x="0" y="-40" width="1000" height="40" fill="url(#scan)" opacity=".5">
+    <animate attributeName="y" from="-40" to="240" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

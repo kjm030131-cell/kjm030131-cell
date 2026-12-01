@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace">
+  <defs>
+    <linearGradient id="sw" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fff9c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3fff9c" stop-opacity=".45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="320" fill="#05080f"/>
+  <g stroke="#3fd0ff" stroke-width="2" fill="none">
+    <path d="M8 30V8H30"/><path d="M970 8H992V30"/><path d="M8 290V312H30"/><path d="M970 312H992V290"/>
+  </g>
+
+  <!-- radar scope, sweep 4s clockwise from 12 o'clock -->
+  <g transform="translate(170 160)">
+    <circle r="135" fill="#061510" stroke="#1d5c42"/>
+    <circle r="90" fill="none" stroke="#123c2c"/>
+    <circle r="45" fill="none" stroke="#123c2c"/>
+    <path d="M-135 0H135M0 -135V135" stroke="#123c2c"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+      <path d="M0 0L0 -135A135 135 0 0 1 95.5 -95.5Z" fill="url(#sw)"/>
+      <path d="M0 0L95.5 -95.5" stroke="#3fff9c" stroke-width="2"/>
+    </g>
+    <!-- blips: angle clockwise from up -> begin = angle/360*4s -->
+    <!-- ARCLIGHT 60deg r100 -->
+    <g transform="rotate(60) translate(0 -100) rotate(-60)">
+      <circle r="6" fill="#ff3b3b" opacity=".15"><animate attributeName="opacity" values="1;.15;.15" keyTimes="0;.8;1" dur="4s" begin="0.67s" repeatCount="indefinite"/></circle>
+      <circle r="6" fill="none" stroke="#ff3b3b" opacity="0"><animate attributeName="r" values="6;18" dur="4s" begin="0.67s" repeatCount="indefinite" keyTimes="0;1"/><animate attributeName="opacity" values=".9;0;0" keyTimes="0;.3;1" dur="4s" begin="0.67s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- HOMERUN 150deg r70 -->
+    <g transform="rotate(150) translate(0 -70) rotate(-150)">
+      <circle r="5" fill="#3fff9c" opacity=".15"><animate attributeName="opacity" values="1;.15;.15" keyTimes="0;.8;1" dur="4s" begin="1.67s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- HOLDEM 235deg r110 -->
+    <g transform="rotate(235) translate(0 -110) rotate(-235)">
+      <circle r="5" fill="#3fff9c" opacity=".15"><animate attributeName="opacity" values="1;.15;.15" keyTimes="0;.8;1" dur="4s" begin="2.61s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- MINICRAFT 310deg r55 -->
+    <g transform="rotate(310) translate(0 -55) rotate(-310)">
+      <circle r="5" fill="#3fff9c" opacity=".15"><animate attributeName="opacity" values="1;.15;.15" keyTimes="0;.8;1" dur="4s" begin="3.44s" repeatCount="indefinite"/></circle>
+    </g>
+    <circle r="3" fill="#3fff9c"/>
+  </g>
+
+  <!-- contact list -->
+  <g font-size="14">
+    <text x="360" y="48" fill="#5f87ad" letter-spacing="2">PROJECTS  04</text>
+    <path d="M360 60H960" stroke="#1d4466"/>
+    <text x="360" y="92" fill="#ff3b3b" font-weight="700">[01] ARCLIGHT</text>
+    <text x="560" y="92" fill="#9cc6e6">mech action · 1v1 duel</text>
+    <text x="960" y="92" fill="#ffb020" text-anchor="end">1ST PLACE</text>
+
+    <text x="360" y="136" fill="#3fff9c" font-weight="700">[02] HOMERUN-KING</text>
+    <text x="560" y="136" fill="#9cc6e6">3D multiplayer baseball</text>
+    <text x="960" y="136" fill="#3fd0ff" text-anchor="end">UNITY PORT</text>
+
+    <text x="360" y="180" fill="#3fff9c" font-weight="700">[03] FRIENDS-HOLDEM</text>
+    <text x="560" y="180" fill="#9cc6e6">private poker room</text>
+    <text x="960" y="180" fill="#3fff9c" text-anchor="end">LIVE</text>
+
+    <text x="360" y="224" fill="#3fff9c" font-weight="700">[04] MINICRAFT</text>
+    <text x="560" y="224" fill="#9cc6e6">voxel sandbox</text>
+    <text x="960" y="224" fill="#5f87ad" text-anchor="end">WEB</text>
+
+    <path d="M360 248H960" stroke="#1d4466"/>
+    <text x="360" y="276" fill="#5f87ad" font-size="12" letter-spacing="1">NEXT: GGONGJUBI — GRADUATION PROJECT (AUTONOMOUS ROBOT)</text>
+    <rect x="952" y="266" width="8" height="12" fill="#3fff9c"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
